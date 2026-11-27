@@ -1,4 +1,4 @@
-Chatbot de Cadastro e Atualização de Clientes 🤖
+Chatbot de Cadastro e Atualização de Clientes.
 
 Projeto desenvolvido como parte de um desafio técnico para uma oportunidade de estágio em Automação e Inteligência Artificial no Dr. Finanças.
 
