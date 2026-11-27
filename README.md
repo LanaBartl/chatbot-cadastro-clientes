@@ -77,5 +77,7 @@ Projeto desenvolvido para fins de aprendizado e demonstração prática de conhe
 📑 informação de contato
 
 email - lanarodriguesbr@gmail.com
+
 telefone - 319 8837-8860
+
 LinkedIn - https://www.linkedin.com/in/lanabartl?utm_source=share_via&utm_content=profile&utm_medium=member_ios
