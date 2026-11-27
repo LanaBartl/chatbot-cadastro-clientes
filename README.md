@@ -47,9 +47,12 @@ Arquivo: Codigo_supabase.sql
 📁 Arquivos do projeto
 
 Arquivo	Descrição
-Chatbot IA - Cadastro e Atualização de Clientes (1).json	Exportação do fluxo de automação do n8n.
-Codigo_supabase.sql	Código SQL utilizado na criação da tabela.
-Chatbot_fluxo_n8n.mp4	Demonstração visual do fluxo de automação.
+
+Chatbot IA - Cadastro e Atualização de Clientes (1).json (Exportação do fluxo de automação do n8n.)
+
+Codigo_supabase.sql	(Código SQL utilizado na criação da tabela.)
+
+Chatbot_fluxo_n8n.mp4	(Demonstração visual do fluxo de automação.)
 
 📚 Conhecimentos aplicados
 
@@ -70,3 +73,9 @@ Aplicar conhecimentos de automação e inteligência artificial na construção 
 ⸻
 
 Projeto desenvolvido para fins de aprendizado e demonstração prática de conhecimentos em Automação e Inteligência Artificial.
+
+📑 informação de contato
+
+email - lanarodriguesbr@gmail.com
+telefone - 319 8837-8860
+LinkedIn - https://www.linkedin.com/in/lanabartl?utm_source=share_via&utm_content=profile&utm_medium=member_ios
